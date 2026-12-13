@@ -1,0 +1,19 @@
+
+```yaml
+namespace: katya_namespace
+name: first_test_coll
+version: 1.0.0
+readme: README.md
+authors:
+    - Katya <katya@example.org>
+description: Коллекция для создания текстовых файлов на удалённых хостах.
+license:
+    - GPL-3.0-or-later
+tags:
+    - file
+        - test
+dependencies: {}
+repository: https://github.com/cat2611/my_own_collection
+documentation: https://github.com/cat2611/my_own_collection/blob/main/README.md
+homepage: https://github.com/cat2611/my_own_collection
+issues: https://github.com/cat2611/my_own_collection/issues

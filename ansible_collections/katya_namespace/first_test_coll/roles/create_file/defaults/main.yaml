@@ -1,0 +1,3 @@
+# katya_namespace/first_test_coll/roles/create_file/defaults/main.yml
+my_test_path: /tmp/default_file.txt
+my_test_content: "Default content from role"

@@ -1,0 +1,5 @@
+#katya_namespace/first_test_coll/roles/create_file/tasks/main.yml
+- name: Create file using my_test module
+  katya_namespace.first_test_coll.my_own_module:
+    path: "{{ my_test_path }}"
+    content: "{{ my_test_content }}"

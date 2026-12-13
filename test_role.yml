@@ -1,0 +1,8 @@
+#test_role.yml
+- name: Test  role from collection
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  roles:
+    - katya_namespace.first_test_coll.create_file
