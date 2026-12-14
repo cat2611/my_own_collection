@@ -1,0 +1,15 @@
+- name: Test my custom module locally
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+  - name: Create a file with my custom module
+    katya_namespace.first_test_coll.my_own_module:
+      path: /tmp/ansible_hello.txt
+      content: "Hello from my first Ansible module!"
+    register: result
+
+  - name: Show the result
+    debug:
+      msg: "{{ result }}"
